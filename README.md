@@ -5,19 +5,51 @@
 **GitHub:** https://github.com/navanika2211  
 **Course:** Web Development  
 
----
 
-## 📌 Project Overview
-This project is a personal homepage created for the Web Development P1 assignment.  
-The goal is to build a clean, responsive, and standards-compliant website using
-HTML, CSS, Bootstrap, and vanilla JavaScript.
-
-The website showcases my background, skills, coursework focus, and starter
-projects, and it is deployed publicly using GitHub Pages.
+This project is a personal homepage created as part of the Web Development P1 course.  
+The website showcases my background, skills, projects, and includes an interactive AI-generated component.  
+It is built using modern front-end technologies and follows accessibility, responsiveness, and code-quality best practices.
 
 ---
 
-## 🌐 Live Website
-👉 **Live URL:** (add your GitHub Pages link here after deployment)
+## Project Objective
 
-Example:
+The objective of this project is to design and develop a professional, responsive, and accessible personal website using only front-end technologies.  
+The site highlights who I am, what I am learning, and the projects I have worked on, while demonstrating clean UI design, ES6 JavaScript usage, and organized project structure.
+
+---
+
+## Screenshots
+
+### Home Page
+![Home Page](./images/profile page.png)
+
+---
+
+## Technologies Used
+
+- HTML5  
+- CSS3  
+- Bootstrap 5  
+- JavaScript (ES6 Modules)  
+- Git & GitHub  
+- GitHub Pages (Deployment)  
+- Prettier (Code formatting)  
+- ESLint (Linting)
+
+---
+
+## Technical Requirements
+
+- A modern web browser (Chrome, Firefox, Safari)
+- No backend or server required
+- JavaScript must be enabled
+
+---
+
+## How to Run / Use the Project
+
+### Run Locally
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/navanika2211/webdev-p1-homepage.git
