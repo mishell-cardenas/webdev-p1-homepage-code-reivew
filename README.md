@@ -4,6 +4,7 @@
 **Author:** Navanika Reddy  
 **GitHub:** https://github.com/navanika2211  
 **Course:** Web Development  
+**Live Website:** https://navanika2211.github.io/webdev-p1-homepage/
 
 
 This project is a personal homepage created as part of the Web Development P1 course.  
