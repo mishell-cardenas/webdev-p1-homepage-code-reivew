@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fun Game | Guess My Mood</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="bg-blobs">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg border-bottom">
+      <div class="container py-2">
+        <a class="navbar-brand fw-bold" href="index.html">Navanika</a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#nav"
+          aria-controls="nav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="nav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+            <li class="nav-item">
+              <a class="nav-link active fw-semibold" href="game.html">Game</a>
+            </li>
+
+            <li class="nav-item ms-lg-2">
+              <button id="themeToggle" class="btn btn-outline-primary btn-sm">
+                🌙 Dark
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="hero">
+      <div class="container">
+        <div class="row g-4 align-items-start">
+          <div class="col-lg-6">
+            <h1 class="display-5 fw-bold mb-2">🎮 Guess My Mood</h1>
+            <p class="hero-text mb-4">
+              Pick a few options and I’ll “analyze” your vibe.  
+            </p>
+
+            <div class="about-card">
+              <h2 class="h5 fw-bold mb-3">1) Choose a color 🎨</h2>
+              <div class="d-flex flex-wrap gap-2 mb-4">
+                <input class="btn-check" type="radio" name="color" id="c1" value="blue" />
+                <label class="btn btn-outline-primary option" for="c1">🔵 Blue</label>
+
+                <input class="btn-check" type="radio" name="color" id="c2" value="pink" />
+                <label class="btn btn-outline-danger option" for="c2">💖 Pink</label>
+
+                <input class="btn-check" type="radio" name="color" id="c3" value="green" />
+                <label class="btn btn-outline-success option" for="c3">🟢 Green</label>
+
+                <input class="btn-check" type="radio" name="color" id="c4" value="purple" />
+                <label class="btn btn-outline-secondary option" for="c4">🟣 Purple</label>
+              </div>
+
+              <h2 class="h5 fw-bold mb-3">2) Choose a music vibe 🎧</h2>
+              <div class="d-flex flex-wrap gap-2 mb-4">
+                <input class="btn-check" type="radio" name="music" id="m1" value="chill" />
+                <label class="btn btn-outline-secondary option" for="m1">🌙 Chill</label>
+
+                <input class="btn-check" type="radio" name="music" id="m2" value="energetic" />
+                <label class="btn btn-outline-primary option" for="m2">🔥 Energetic</label>
+
+                <input class="btn-check" type="radio" name="music" id="m3" value="calm" />
+                <label class="btn btn-outline-success option" for="m3">🎻 Calm</label>
+              </div>
+
+              <h2 class="h5 fw-bold mb-3">3) Weekend plan? 🗓️</h2>
+              <div class="d-flex flex-wrap gap-2 mb-4">
+                <input class="btn-check" type="radio" name="plan" id="p1" value="movies" />
+                <label class="btn btn-outline-secondary option" for="p1">🎬 Movies</label>
+
+                <input class="btn-check" type="radio" name="plan" id="p2" value="drawing" />
+                <label class="btn btn-outline-primary option" for="p2">🎨 Drawing</label>
+
+                <input class="btn-check" type="radio" name="plan" id="p3" value="food" />
+                <label class="btn btn-outline-success option" for="p3">🍔 Food hunt</label>
+              </div>
+
+              <div class="d-flex flex-wrap gap-2">
+                <button id="analyzeBtn" class="btn btn-primary px-4">
+                  🤖 Analyze Mood
+                </button>
+                <button id="resetBtn" class="btn btn-outline-secondary px-4">
+                  ♻️ Reset
+                </button>
+              </div>
+
+              <div class="mt-4">
+                <div id="alertBox" class="alert alert-warning d-none" role="alert">
+                  Please select one option in each section 🙂
+                </div>
+
+                <div id="resultCard" class="wavy-note mt-3 d-none">
+                  <h3 class="h4 fw-bold mb-1" id="moodTitle"></h3>
+                  <p class="about-text mb-0" id="moodDesc"></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="wavy-note">
+              <h2 class="h4 fw-bold mb-2">✨ How it works</h2>
+              <p class="about-text mb-0">
+                Your choices are analyzed, then the page picks a mood .
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container d-flex justify-content-between">
+        <span>© <span id="year"></span> Navanika Reddy</span>
+        <span></span>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    <script>
+    
+      document.getElementById("year").textContent = new Date().getFullYear();
+      const toggleBtn = document.getElementById("themeToggle");
+      const rootEl = document.documentElement;
+
+      function setTheme(theme) {
+        rootEl.setAttribute("data-theme", theme);
+        localStorage.setItem("theme", theme);
+        toggleBtn.textContent = theme === "dark" ? "☀️ Light" : "🌙 Dark";
+      }
+
+      const savedTheme = localStorage.getItem("theme") || "light";
+      setTheme(savedTheme);
+
+      toggleBtn.addEventListener("click", () => {
+        const current = rootEl.getAttribute("data-theme");
+        setTheme(current === "dark" ? "light" : "dark");
+      });
+
+      const analyzeBtn = document.getElementById("analyzeBtn");
+      const resetBtn = document.getElementById("resetBtn");
+      const alertBox = document.getElementById("alertBox");
+
+      const resultCard = document.getElementById("resultCard");
+      const moodTitle = document.getElementById("moodTitle");
+      const moodDesc = document.getElementById("moodDesc");
+
+      function getSelected(name) {
+        return document.querySelector(`input[name="${name}"]:checked`)?.value || null;
+      }
+
+      function showAlert(show) {
+        alertBox.classList.toggle("d-none", !show);
+      }
+
+      function showResult(title, desc) {
+        moodTitle.textContent = title;
+        moodDesc.textContent = desc;
+        resultCard.classList.remove("d-none");
+      }
+
+      analyzeBtn.addEventListener("click", () => {
+        const color = getSelected("color");
+        const music = getSelected("music");
+        const plan = getSelected("plan");
+
+        if (!color || !music || !plan) {
+          showAlert(true);
+          resultCard.classList.add("d-none");
+          return;
+        }
+
+        showAlert(false);
+        let mood = "Creative ✨";
+        let desc =
+          "You love expressing yourself and enjoy exploring ideas through design, music, and fun projects.";
+
+        if (music === "energetic" && plan === "food") {
+          mood = "Energetic 🔥";
+          desc =
+            "You’re full of energy and love lively experiences — exploring places, trying food, and staying active.";
+        } else if (music === "calm" && plan === "movies") {
+          mood = "Chill 🌙";
+          desc =
+            "You enjoy calm vibes and cozy moments — relaxing, watching movies, and recharging your energy.";
+        } else if (color === "purple" && plan === "drawing") {
+          mood = "Artistic 🎨";
+          desc =
+            "You’re an artistic soul — you like creating things, experimenting with style, and building something unique.";
+        } else if (color === "green" && music === "calm") {
+          mood = "Focused 🌿";
+          desc =
+            "You like balance and clarity — you stay grounded, learn consistently, and enjoy steady progress.";
+        } else if (music === "chill" && plan === "drawing") {
+          mood = "Soft Creative 💫";
+          desc =
+            "You’re creative in a calm way — you enjoy relaxing while making something pretty and meaningful.";
+        }
+
+        showResult(mood, desc);
+      });
+
+      resetBtn.addEventListener("click", () => {
+        document.querySelectorAll('input[type="radio"]').forEach((r) => (r.checked = false));
+        showAlert(false);
+        resultCard.classList.add("d-none");
+      });
+    </script>
+  </body>
+</html>
