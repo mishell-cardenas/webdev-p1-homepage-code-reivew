@@ -22,7 +22,7 @@ The site highlights who I am, what I am learning, and the projects I have worked
 ## Screenshots
 
 ### Home Page
-![Home Page](./images/profile page.png)
+![Home Page](./images/profile%20page.png)
 
 ---
 
