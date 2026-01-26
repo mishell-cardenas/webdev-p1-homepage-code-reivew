@@ -54,3 +54,11 @@ The site highlights who I am, what I am learning, and the projects I have worked
 1. Clone the repository:
    ```bash
    git clone https://github.com/navanika2211/webdev-p1-homepage.git
+
+ ## 🤖 GenAI Usage
+
+Generative AI (ChatGPT – GPT-5.2) was used during this project to support ideation, and documentation.
+
+AI assistance included refining user personas and user stories, structuring the design document, and providing guidance on accessibility, GitHub deployment, and README formatting. AI was also used to brainstorm ideas for the interactive game page.
+
+
