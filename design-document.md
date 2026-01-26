@@ -82,94 +82,35 @@ The website consists of the following pages:
 
 ---
 
-## 7. Wireframes / Page Layout (Text Description)
+## 7. Wireframes / Page Layout
 
-### Home Page
-________________________________________________________________________________
-[ Navanika ]                         [ Home ] [ About ] [ Projects ] [ Game ] [🌙 Dark]
-________________________________________________________________________________
-|                                                                              |
-|          _________________          Hi there, I'm [ Name ] 👋                |
-|         |                 |                                                  |
-|         |                 |         [ Short Bio Paragraph - 2-3 lines of     |
-|         |      IMAGE      |          text explaining role and goals. ]       |
-|         |   PLACEHOLDER   |                                                  |
-|         |                 |         [ Secondary Bio Paragraph - additional   |
-|         |                 |          context about the portfolio content. ]  |
-|         |_________________|                                                  |
-|                                         [ ICON ] [ ICON ]                    |
-|______________________________________________________________________________|
+The following wireframes illustrate the initial layout and structure of each page in the website. These mockups guided the final visual and structural design.
 
-### About Page
+### Home Page Wireframe
+![Home Page Wireframe](images/wireframe-home.png)
 
-________________________________________________________________________________
-[ Navanika ]                         [ Home ] [ About ] [ Projects ] [ Game ] [🌙 Dark]
-________________________________________________________________________________
-|                                                                              |
-|  About Me                                                                    |
-|                                                                              |
-|   ____________________________        ____________________________________   |
-|  | 🎓 Education               |      | ✨ Hover to reveal more about me   |  |
-|  | [ University Name ]        |      |                                    |  |
-|  | [ Degree Program ]         |      | [ Long-form paragraph about        |  |
-|  |____________________________|      |   graduate studies, design         |  |
-|                                      |   philosophy, and hobbies like     |  |
-|   ____________________________       |   sketching and exploring food. ]   |  |
-|  | 📌 Skills                  |      |                                    |  |
-|  | ✨ [Skill 1], [Skill 2]    |      |                                    |  |
-|  | ✨ [Skill 3], [Skill 4]    |      |                                    |  |
-|  | ✨ [Skill 5], [Skill 6]    |      |                                    |  |
-|  |____________________________|      |____________________________________|  |
-|______________________________________________________________________________|
-### Projects Page
-________________________________________________________________________________
-[ Navanika ]                         [ Home ] [ About ] [ Projects ] [ Game ] [🌙 Dark]
-________________________________________________________________________________
-|                                                                              |
-|                               Projects                                       |
-|               [ Subtext: A selection of academic/personal projects. ]        |
-|                                                                              |
-|   __________________________            __________________________           |
-|  |       [ PROJECT IMAGE ]  |          |       [ PROJECT IMAGE ]  |          |
-|  |__________________________|          |__________________________|          |
-|  |                          |          |                          |          |
-|  |  Speech Emotion Rec.     |          |  Epileptic Seizure Det.  |          |
-|  |  [ Tech/Summary text ]   |          |  [ Tech/Summary text ]   |          |
-|  |                          |          |                          |          |
-|  |  [ 🔗 View on GitHub ]   |          |  [ 🔗 View on GitHub ]   |           |
-|  |__________________________|          |__________________________|          |
-|______________________________________________________________________________|
- 
+This wireframe shows the main landing section with a profile image on the left, an introduction on the right, and navigation links at the top.
 
-### Game Page
-________________________________________________________________________________
-[ Navanika ]                         [ Home ] [ About ] [ Projects ] [ Game ] [🌙 Dark]
-________________________________________________________________________________
-|                                                                              |
-|  🎮 Guess My Mood                    ✨ How it works                         |
-|  [ Pick a few options text... ]      [ Explanation block of text             |
-|                                        with a soft background color. ]       |
-|   ____________________________                                               |
-|  |                            |                                              |
-|  | 1) Choose a color 🎨       |      ______________________________________  |
-|  | [B] [P] [G] [P]            |     |                                      | |
-|  |                            |     |  ✨ Hover to reveal more about me    | |
-|  | 2) Choose a music vibe 🎧  |     |                                      | |
-|  | [Chill] [Energetic] [Calm] |     |  [ Long Bio Text Paragraph about     | |
-|  |                            |     |   design, development, and digital   | |
-|  | 3) Weekend plan? 🗓️        |     |   experiences. ]                     | |
-|  | [Movies] [Drawing] [Food]  |     |______________________________________| |
-|  |                            |                                              |
-|  | [ Analyze Mood ] [ Reset ] |                                              |
-|  |____________________________|                                              |
+---
 
-|   ____________________________                                               |
-|  |  Creative ✨               |                                              |
-|  |                            |                                              |
-|  | [ Text describing the mood |                                              |
-|  |   result based on picks. ] |                                              |
-|  |____________________________|                                              |
-|______________________________________________________________________________|
+### About Page Wireframe
+![About Page Wireframe](images/wireframe-aboutme.png)
+
+This wireframe represents the two-column layout used to display education and skills on the left and personal information on the right.
+
+---
+
+### Projects Page Wireframe
+![Projects Page Wireframe](images/wireframe-projects.png)
+
+This wireframe demonstrates the grid-based layout for showcasing multiple projects, each linking to a GitHub repository.
+
+---
+
+### Game / Creative Page Wireframe
+![Game Page Wireframe](images/wireframe-game.png)
+
+This wireframe outlines the creative component of the website, implemented as an interactive game to differentiate the site from standard portfolios.
 
 ## 8. Tools and Technologies Used
 - HTML5  
